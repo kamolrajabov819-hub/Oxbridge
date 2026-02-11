@@ -24,12 +24,12 @@ export const Hero = () => {
 
   return (
     <section ref={containerRef} className="relative py-16 md:py-24 overflow-hidden">
-      {/* Background gradient with parallax */}
+      {/* Background decoration */}
       <motion.div 
-        className="absolute inset-0 opacity-30"
+        className="absolute inset-0 opacity-10"
         style={{
           y: backgroundY,
-          background: 'linear-gradient(135deg, hsl(15 65% 55% / 0.1) 0%, hsl(35 70% 50% / 0.1) 50%, hsl(220 45% 25% / 0.1) 100%)'
+          background: 'var(--gradient-hero)'
         }}
       />
       
@@ -43,7 +43,7 @@ export const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <span className="inline-block px-4 py-1.5 mb-6 text-sm font-medium rounded-full bg-secondary text-secondary-foreground">
+            <span className="inline-block px-4 py-1.5 mb-6 text-sm font-medium rounded-full bg-accent-100 text-accent-700 border border-accent-200">
               {t('hero.tagline')}
             </span>
           </motion.div>
@@ -52,12 +52,11 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight mb-6"
+            className="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold text-primary-600 leading-tight mb-6"
           >
             Nurturing the{' '}
             <span 
-              className="bg-clip-text text-transparent"
-              style={{ backgroundImage: 'var(--gradient-journey)' }}
+              className="bg-clip-text text-transparent bg-gradient-to-r from-secondary-500 to-secondary-600"
             >
               complete child
             </span>
@@ -68,7 +67,7 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10"
+            className="text-lg md:text-xl text-neutral-600 leading-relaxed mb-10"
           >
             {t('hero.description')}
           </motion.p>
@@ -80,7 +79,7 @@ export const Hero = () => {
             whileHover={{ scale: 1.02, y: -2 }}
             whileTap={{ scale: 0.98 }}
             onClick={scrollToJourney}
-            className="group inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-all duration-300 shadow-soft hover:shadow-medium"
+            className="group inline-flex items-center gap-2 px-8 py-4 bg-secondary-500 text-neutral-white font-semibold rounded-xl hover:bg-secondary-400 transition-all duration-300 shadow-soft hover:shadow-medium"
           >
             {t('hero.cta')}
             <motion.span

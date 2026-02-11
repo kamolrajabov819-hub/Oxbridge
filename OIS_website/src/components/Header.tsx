@@ -35,7 +35,7 @@ export const Header = () => {
           
           <Link 
             to="/book-tour"
-            className="hidden sm:block px-4 py-2 bg-primary text-primary-foreground text-sm font-medium rounded-lg hover:opacity-90 transition-opacity"
+            className="hidden sm:block px-4 py-2 bg-secondary-500 text-neutral-white text-sm font-medium rounded-lg hover:bg-secondary-400 transition-colors"
           >
             {t('common.bookTour')}
           </Link>
@@ -43,7 +43,7 @@ export const Header = () => {
           {/* Mobile: Icon-only Book Tour button */}
           <Link 
             to="/book-tour"
-            className="sm:hidden p-2 bg-primary text-primary-foreground rounded-lg hover:opacity-90 transition-opacity"
+            className="sm:hidden p-2 bg-secondary-500 text-neutral-white rounded-lg hover:bg-secondary-400 transition-colors"
             aria-label={t('common.bookTour')}
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

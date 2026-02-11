@@ -40,13 +40,13 @@ export const StatsSection = () => {
   const { ref, isInView } = useInView({ threshold: 0.2 });
 
   return (
-    <section ref={ref} className="py-16 md:py-24 bg-secondary/50">
+    <section ref={ref} className="py-16 md:py-24 bg-neutral-50">
       <div className="container max-w-6xl mx-auto px-4">
         <FadeIn className="text-center mb-12">
-          <h2 className="font-serif text-2xl md:text-3xl font-semibold text-foreground mb-3">
+          <h2 className="font-serif text-2xl md:text-3xl font-semibold text-primary-600 mb-3">
             Trusted by Families Worldwide
           </h2>
-          <p className="text-muted-foreground max-w-xl mx-auto">
+          <p className="text-neutral-500 max-w-xl mx-auto">
             Our track record speaks to the transformative education we provide.
           </p>
         </FadeIn>
@@ -61,19 +61,19 @@ export const StatsSection = () => {
               <motion.div
                 whileHover={{ y: -4, scale: 1.02 }}
                 transition={{ duration: 0.2 }}
-                className="p-6 rounded-xl bg-card border border-border shadow-soft hover:shadow-medium transition-shadow duration-300"
+                className="p-6 rounded-xl bg-neutral-white border border-neutral-200 shadow-soft hover:shadow-medium transition-shadow duration-300"
               >
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary mb-4">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary-100 text-primary-600 mb-4">
                   {stat.icon}
                 </div>
-                <div className="font-serif text-3xl md:text-4xl font-semibold text-foreground mb-1">
+                <div className="font-serif text-3xl md:text-4xl font-semibold text-primary-600 mb-1">
                   <CountUp 
                     end={stat.value} 
                     suffix={stat.suffix || ''} 
                     duration={2000 + index * 200}
                   />
                 </div>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
+                <p className="text-sm text-neutral-500 font-medium">{stat.label}</p>
               </motion.div>
             </FadeIn>
           ))}
